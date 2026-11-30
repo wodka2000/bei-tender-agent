@@ -11643,7 +11643,7 @@
     "country": "LUX",
     "cpv_codes": "",
     "deadline": "2026-11-29",
-    "status": "Open",
+    "status": "Closed",
     "publication_date": "2026-10-28",
     "source_url": "https://www.eib.org/en/about/procurement/calls/all/maa-010010",
     "source": "EIB",
@@ -12234,5 +12234,18 @@
     "source": "World Bank",
     "category": "IT / Digitale",
     "first_seen": "2026-11-26T17:23:07.606318"
+  },
+  "EIB-20190162-04": {
+    "title": "Sélection d’un Cabinet chargé de Maîtrise d’Œuvre Institutionnelle, Sociale et Environnementale (MOISE) pour la mise en œuvre du Plan d’Action de Réinstallation et du Plan de Gestion Environnementale et Sociale du projet PRIRTEM – Avis à manifestation d’intérêt",
+    "buyer": "European Investment Bank (EIB)",
+    "country": "LUX",
+    "cpv_codes": "",
+    "deadline": "",
+    "status": "Unknown",
+    "publication_date": "2026-11-30",
+    "source_url": "https://www.eib.org/en/about/procurement/calls/all/20190162-04",
+    "source": "EIB",
+    "category": "Altro",
+    "first_seen": "2026-11-30T19:47:29.781169"
   }
 }
