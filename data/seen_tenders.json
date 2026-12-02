@@ -11838,7 +11838,7 @@
     "country": "Syrian Arab Republic",
     "cpv_codes": "",
     "deadline": "2026-11-30",
-    "status": "Open",
+    "status": "Closed",
     "publication_date": "2026-11-09",
     "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00480005",
     "source": "World Bank",
@@ -12247,5 +12247,57 @@
     "source": "EIB",
     "category": "Altro",
     "first_seen": "2026-11-30T19:47:29.781169"
+  },
+  "232949-2017": {
+    "title": "Lussemburgo-Lussemburgo: Controllo normativo per il settore ambientale, delle attrezzature tecniche e dell'accessibilità per le persone con ridotte capacità motorie",
+    "buyer": "Parlamento europeo",
+    "country": "LUX",
+    "cpv_codes": "79140000",
+    "deadline": "2017-09-11",
+    "status": "Closed",
+    "publication_date": "2017-06-20+02:00",
+    "source_url": "https://ted.europa.eu/it/notice/-/detail/232949-2017",
+    "source": "TED",
+    "category": "Servizi Legali",
+    "first_seen": "2026-12-02T03:42:54.458310"
+  },
+  "WB-OP00484638": {
+    "title": "PIU Procurement Specialist",
+    "buyer": "Office of the Minister of State for Administrative Reform",
+    "country": "Lebanon",
+    "cpv_codes": "",
+    "deadline": "2026-12-14",
+    "status": "Open",
+    "publication_date": "2026-11-30",
+    "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00484638",
+    "source": "World Bank",
+    "category": "Altro",
+    "first_seen": "2026-12-02T03:42:54.458310"
+  },
+  "WB-OP00484635": {
+    "title": "PIU Project Coordinator",
+    "buyer": "Office of the Minister of State for Administrative Reform",
+    "country": "Lebanon",
+    "cpv_codes": "",
+    "deadline": "2026-12-14",
+    "status": "Open",
+    "publication_date": "2026-11-30",
+    "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00484635",
+    "source": "World Bank",
+    "category": "Altro",
+    "first_seen": "2026-12-02T03:42:54.458310"
+  },
+  "WB-OP00484641": {
+    "title": "PIU Financial Management Specialist",
+    "buyer": "Office of the Minister of State for Administrative Reform",
+    "country": "Lebanon",
+    "cpv_codes": "",
+    "deadline": "2026-12-14",
+    "status": "Open",
+    "publication_date": "2026-11-30",
+    "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00484641",
+    "source": "World Bank",
+    "category": "Servizi Finanziari",
+    "first_seen": "2026-12-02T03:42:54.458310"
   }
 }
