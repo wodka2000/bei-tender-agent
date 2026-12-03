@@ -11734,7 +11734,7 @@
     "country": "LUX",
     "cpv_codes": "",
     "deadline": "2026-12-02",
-    "status": "Open",
+    "status": "Closed",
     "publication_date": "2026-11-03",
     "source_url": "https://www.eib.org/en/about/procurement/calls/all/20190875-03",
     "source": "EIB",
@@ -11747,7 +11747,7 @@
     "country": "LUX",
     "cpv_codes": "",
     "deadline": "2026-12-02",
-    "status": "Open",
+    "status": "Closed",
     "publication_date": "2026-11-03",
     "source_url": "https://www.eib.org/en/about/procurement/calls/all/20190875-02",
     "source": "EIB",
@@ -12299,5 +12299,31 @@
     "source": "World Bank",
     "category": "Servizi Finanziari",
     "first_seen": "2026-12-02T03:42:54.458310"
+  },
+  "EIB-20170017-09": {
+    "title": "Energy Efficiency Improvement and Rehabilitation Works for the Oncological Institute",
+    "buyer": "European Investment Bank (EIB)",
+    "country": "LUX",
+    "cpv_codes": "",
+    "deadline": "",
+    "status": "Unknown",
+    "publication_date": "2026-12-02",
+    "source_url": "https://www.eib.org/en/about/procurement/calls/all/20170017-09",
+    "source": "EIB",
+    "category": "Costruzioni",
+    "first_seen": "2026-12-03T08:23:15.081797"
+  },
+  "EIB-aa-012414001": {
+    "title": "Western Balkans Investment Framework (WBIF) Infrastructure Project Facility Technical Assistance 14 (IPF 14): Digital; Clean Energy; Environment and Climate Change; Social and Sustainable Transport",
+    "buyer": "European Investment Bank (EIB)",
+    "country": "LUX",
+    "cpv_codes": "",
+    "deadline": "2027-01-27",
+    "status": "Open",
+    "publication_date": "2026-12-03",
+    "source_url": "https://www.eib.org/en/about/procurement/calls/all/aa-012414001",
+    "source": "EIB",
+    "category": "Costruzioni",
+    "first_seen": "2026-12-03T08:23:15.081797"
   }
 }
