@@ -11565,7 +11565,7 @@
     "country": "LUX",
     "cpv_codes": "",
     "deadline": "2026-12-03",
-    "status": "Open",
+    "status": "Closed",
     "publication_date": "2026-10-16",
     "source_url": "https://www.eib.org/en/about/procurement/calls/all/20170017-08",
     "source": "EIB",
@@ -12325,5 +12325,31 @@
     "source": "EIB",
     "category": "Costruzioni",
     "first_seen": "2026-12-03T08:23:15.081797"
+  },
+  "EIB-20230866-04": {
+    "title": "Extension en 400kV du poste 400/225kV AGADIR",
+    "buyer": "European Investment Bank (EIB)",
+    "country": "LUX",
+    "cpv_codes": "",
+    "deadline": "",
+    "status": "Unknown",
+    "publication_date": "2026-12-03",
+    "source_url": "https://www.eib.org/en/about/procurement/calls/all/20230866-04",
+    "source": "EIB",
+    "category": "Altro",
+    "first_seen": "2026-12-04T15:27:42.340054"
+  },
+  "EIB-aa-010963007": {
+    "title": "Programme Manager for the Green Gateway - Greening Financial Systems Technical Assistance Programme - Phase II",
+    "buyer": "European Investment Bank (EIB)",
+    "country": "LUX",
+    "cpv_codes": "",
+    "deadline": "2027-01-21",
+    "status": "Open",
+    "publication_date": "2026-12-04",
+    "source_url": "https://www.eib.org/en/about/procurement/calls/all/aa-010963007",
+    "source": "EIB",
+    "category": "Servizi Finanziari",
+    "first_seen": "2026-12-04T15:27:42.340054"
   }
 }
