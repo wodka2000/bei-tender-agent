@@ -11994,7 +11994,7 @@
     "country": "Lebanon",
     "cpv_codes": "",
     "deadline": "2026-12-04",
-    "status": "Open",
+    "status": "Closed",
     "publication_date": "2026-11-19",
     "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00481366",
     "source": "World Bank",
@@ -12351,5 +12351,31 @@
     "source": "EIB",
     "category": "Servizi Finanziari",
     "first_seen": "2026-12-04T15:27:42.340054"
+  },
+  "238411-2017": {
+    "title": "Italia-Milano: Servizi giuridici",
+    "buyer": "Lombardia Informatica SpA",
+    "country": "ITA",
+    "cpv_codes": "79100000",
+    "deadline": "2017-07-24",
+    "status": "Closed",
+    "publication_date": "2017-06-22+02:00",
+    "source_url": "https://ted.europa.eu/it/notice/-/detail/238411-2017",
+    "source": "TED",
+    "category": "Servizi Legali",
+    "first_seen": "2026-12-05T15:58:25.738659"
+  },
+  "238597-2017": {
+    "title": "Lussemburgo-Luxembourg: PLG International Lawyers",
+    "buyer": "PLG International Lawyers",
+    "country": "LUX",
+    "cpv_codes": "79100000",
+    "deadline": "",
+    "status": "Unknown",
+    "publication_date": "2017-06-22+02:00",
+    "source_url": "https://ted.europa.eu/it/notice/-/detail/238597-2017",
+    "source": "TED",
+    "category": "Servizi Legali",
+    "first_seen": "2026-12-05T15:58:25.738659"
   }
 }
