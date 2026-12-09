@@ -12403,5 +12403,18 @@
     "source": "EIB",
     "category": "Ambiente",
     "first_seen": "2026-12-07T20:18:15.087837"
+  },
+  "EIB-filesprocurementnon-eu-notices20170159-12-tenderinv-cn-2026-12-09-pdf": {
+    "title": "Environmental Consultant",
+    "buyer": "European Investment Bank (EIB)",
+    "country": "LUX",
+    "cpv_codes": "",
+    "deadline": "2027-01-05",
+    "status": "Open",
+    "publication_date": "2026-12-09",
+    "source_url": "https://www.eib.org/en/about/procurement/calls/all/filesprocurementnon-eu-notices20170159-12-tenderinv-cn-2026-12-09-pdf",
+    "source": "EIB",
+    "category": "Ambiente",
+    "first_seen": "2026-12-09T21:51:41.232802"
   }
 }
