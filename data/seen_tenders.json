@@ -12494,5 +12494,44 @@
     "source": "World Bank",
     "category": "Altro",
     "first_seen": "2026-12-10T23:37:43.759039"
+  },
+  "246212-2017": {
+    "title": "Belgio-Bruxelles: Servizi di indagine",
+    "buyer": "SPF Économie, PME, classes moyennes et énergie",
+    "country": "BEL",
+    "cpv_codes": "79100000",
+    "deadline": "2017-08-08",
+    "status": "Closed",
+    "publication_date": "2017-06-28+02:00",
+    "source_url": "https://ted.europa.eu/it/notice/-/detail/246212-2017",
+    "source": "TED",
+    "category": "Servizi Legali",
+    "first_seen": "2026-12-11T23:58:51.023282"
+  },
+  "246256-2017": {
+    "title": "Belgio-Bruxelles: Servizi giuridici",
+    "buyer": "Régie des bâtiments",
+    "country": "BEL",
+    "cpv_codes": "79100000, 79111000",
+    "deadline": "2017-07-25",
+    "status": "Closed",
+    "publication_date": "2017-06-28+02:00",
+    "source_url": "https://ted.europa.eu/it/notice/-/detail/246256-2017",
+    "source": "TED",
+    "category": "Servizi Legali",
+    "first_seen": "2026-12-11T23:58:51.023282"
+  },
+  "EIB-20190001-13": {
+    "title": "Supply of new low-floor multi-section articulated Tramways 26-27 metres length, including a set of main, wearing and consumable spare parts, a set of equipment and tools for maintenance and repair, and related services, up to a total budget of €7,790,412.00 (seven million seven hundred ninety thousand four hundred twelve euros), sales taxes and customs duties excluded",
+    "buyer": "European Investment Bank (EIB)",
+    "country": "LUX",
+    "cpv_codes": "",
+    "deadline": "2026-10-14",
+    "status": "Closed",
+    "publication_date": "2026-08-14",
+    "source_url": "https://www.eib.org/en/about/procurement/calls/all/20190001-13",
+    "source": "EIB",
+    "category": "Altro",
+    "first_seen": "2026-12-11T23:58:51.023282"
   }
 }
