@@ -12624,5 +12624,18 @@
     "source": "EIB",
     "category": "IT / Digitale",
     "first_seen": "2026-12-15T02:55:34.429068"
+  },
+  "WB-OP00487292": {
+    "title": "Senior Credit Officer",
+    "buyer": "Kafalat sal",
+    "country": "Lebanon",
+    "cpv_codes": "",
+    "deadline": "2027-01-04",
+    "status": "Open",
+    "publication_date": "2026-12-14",
+    "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487292",
+    "source": "World Bank",
+    "category": "Altro",
+    "first_seen": "2026-12-16T02:41:33.474340"
   }
 }
