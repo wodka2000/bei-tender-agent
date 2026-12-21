@@ -12689,5 +12689,18 @@
     "source": "TED",
     "category": "Servizi Legali",
     "first_seen": "2026-12-20T12:56:16.856043"
+  },
+  "EIB-cft-1848": {
+    "title": "Banking and Financial Skills Training Services",
+    "buyer": "European Investment Bank (EIB)",
+    "country": "LUX",
+    "cpv_codes": "",
+    "deadline": "2027-01-28",
+    "status": "Open",
+    "publication_date": "2026-12-21",
+    "source_url": "https://www.eib.org/en/about/procurement/calls/all/cft-1848",
+    "source": "EIB",
+    "category": "Servizi Finanziari",
+    "first_seen": "2026-12-21T16:22:51.395934"
   }
 }
