@@ -11812,7 +11812,7 @@
     "country": "LUX",
     "cpv_codes": "",
     "deadline": "2026-12-21",
-    "status": "Open",
+    "status": "Closed",
     "publication_date": "2026-11-06",
     "source_url": "https://www.eib.org/en/about/procurement/calls/all/20230238-06",
     "source": "EIB",
@@ -12702,5 +12702,18 @@
     "source": "EIB",
     "category": "Servizi Finanziari",
     "first_seen": "2026-12-21T16:22:51.395934"
+  },
+  "EIB-moldova-–-road-construction-works-–-rehabilitation-of-m5-border-with-ukraine-criva-balti-chisinau-tiraspol-border-with-ukraine-road-lot-iv-km-103750-km-133000": {
+    "title": "Moldova – Road construction works – Rehabilitation of M5 Border with Ukraine - Criva - Balti - Chisinau - Tiraspol- Border with Ukraine Road, (Lot IV, km 103+750 - km 133+000)",
+    "buyer": "European Investment Bank (EIB)",
+    "country": "LUX",
+    "cpv_codes": "",
+    "deadline": "2027-02-02",
+    "status": "Open",
+    "publication_date": "2026-12-16",
+    "source_url": "https://www.eib.org/en/about/procurement/calls/all/moldova-–-road-construction-works-–-rehabilitation-of-m5-border-with-ukraine-criva-balti-chisinau-tiraspol-border-with-ukraine-road-lot-iv-km-103750-km-133000",
+    "source": "EIB",
+    "category": "Costruzioni",
+    "first_seen": "2026-12-22T14:41:10.586580"
   }
 }
