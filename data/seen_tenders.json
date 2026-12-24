@@ -12806,5 +12806,18 @@
     "source": "EIB",
     "category": "Altro",
     "first_seen": "2026-12-23T14:28:41.860905"
+  },
+  "266930-2017": {
+    "title": "Italia-Roma: Servizi di consulenza in materia di brevetti e diritti d'autore",
+    "buyer": "Istituto Poligrafico e Zecca dello Stato SpA",
+    "country": "ITA",
+    "cpv_codes": "79120000",
+    "deadline": "",
+    "status": "Unknown",
+    "publication_date": "2017-07-11+02:00",
+    "source_url": "https://ted.europa.eu/it/notice/-/detail/266930-2017",
+    "source": "TED",
+    "category": "Servizi Legali",
+    "first_seen": "2026-12-24T14:29:16.424962"
   }
 }
