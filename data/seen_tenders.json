@@ -12819,5 +12819,31 @@
     "source": "TED",
     "category": "Servizi Legali",
     "first_seen": "2026-12-24T14:29:16.424962"
+  },
+  "272185-2017": {
+    "title": "Italia-Torino: Servizi di consulenza e informazione giuridica",
+    "buyer": "Azienda Ospedaliero-Universitaria Città della Salute e della Scienza di Torino",
+    "country": "ITA",
+    "cpv_codes": "79140000",
+    "deadline": "2017-09-27",
+    "status": "Closed",
+    "publication_date": "2017-07-14+02:00",
+    "source_url": "https://ted.europa.eu/it/notice/-/detail/272185-2017",
+    "source": "TED",
+    "category": "Servizi Legali",
+    "first_seen": "2026-12-26T13:51:09.348375"
+  },
+  "274456-2017": {
+    "title": "Italia-Brescia: Servizi di assicurazione di autoveicoli",
+    "buyer": "ATS di Brescia",
+    "country": "ITA",
+    "cpv_codes": "79132000",
+    "deadline": "",
+    "status": "Unknown",
+    "publication_date": "2017-07-15+02:00",
+    "source_url": "https://ted.europa.eu/it/notice/-/detail/274456-2017",
+    "source": "TED",
+    "category": "Servizi Legali",
+    "first_seen": "2026-12-26T13:51:09.348375"
   }
 }
